@@ -69,7 +69,8 @@ def rows(fname, kind):
             continue
         closed = "(CLOSED)" in name.upper() or r.get("Active", "") == "NO"
         out.append({
-            "id": r["row_id"], "kind": kind,
+            # closed candidates are not "to verify" any more: list them as Closed
+            "id": r["row_id"], "kind": "Closed" if (closed and kind == "Candidate") else kind,
             "name": name.replace(" (CLOSED)", ""),
             "aka": r.get("Factory Name / Formerly Known As", ""),
             "street": r.get("Street Address", ""), "city": r.get("City", ""),
