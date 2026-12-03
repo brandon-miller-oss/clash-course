@@ -2551,3 +2551,31 @@ L2555,Candidates_to_Verify,O90,Northstar Systembuilt LLC,Flag_for_Review,YES,NO,
 L2556,Manufacturers,A190,Red Feather Industries Lca,New row,,Promoted from Candidates_to_Verify row 80 (Eligible).,12/03/2026: Brandon approved promoting eligible candidates to Manufacturers
 L2557,Candidates_to_Verify,T80,Red Feather Industries Lca,Possible_Match_In_Database,,Added to Manufacturers row 190 (12/03/2026),12/03/2026: Brandon approved promoting eligible candidates to Manufacturers
 L2558,Candidates_to_Verify,O80,Red Feather Industries Lca,Flag_for_Review,YES,NO,12/03/2026: Brandon approved promoting eligible candidates to Manufacturers
+L2559,Manufacturers,Y134,Southern Heritage Homes,Outreach_Notes (latest),[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2560,Manufacturers,T134,Southern Heritage Homes,Build_Method,Unknown,Volumetric + Panelized,11/24/2026 Brandon phone call (call sheet notes)
+L2561,Manufacturers,L134,Southern Heritage Homes,Residential_Type,SF-Only,SF-and-MF,11/24/2026 Brandon phone call (call sheet notes)
+L2562,Manufacturers,V134,Southern Heritage Homes,Outreach_Status,[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2563,Manufacturers,W134,Southern Heritage Homes,Outreach_Date,[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2564,Manufacturers,N134,Southern Heritage Homes,Verification_Notes,(appended),"11/24/2026 call: own factory in Rocky Mount, VA; SF and light MF; both panelized and volumetric.",11/24/2026 Brandon phone call (call sheet notes)
+L2565,Manufacturers,Y137,SteelHomes,Outreach_Notes (latest),[private],[private],12/03/2026 Brandon phone call (call sheet notes)
+L2566,Manufacturers,T137,SteelHomes,Build_Method,Likely Panelized - verify,Panelized-Only,12/03/2026 Brandon phone call (call sheet notes)
+L2567,Manufacturers,V137,SteelHomes,Outreach_Status,[private],[private],12/03/2026 Brandon phone call (call sheet notes)
+L2568,Manufacturers,W137,SteelHomes,Outreach_Date,[private],[private],12/03/2026 Brandon phone call (call sheet notes)
+L2569,Manufacturers,N137,SteelHomes,Verification_Notes,(appended),"12/03/2026 call: steel-frame panelized factory in Opa-Locka, FL. Panelized-only: Not eligible.",12/03/2026 Brandon phone call (call sheet notes)
+L2570,Manufacturers,Y115,PLAD Homes & Suofeiya USA,Outreach_Notes (latest),[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2571,Manufacturers,T115,PLAD Homes & Suofeiya USA,Build_Method,Likely Panelized - verify,Panelized-Only,11/24/2026 Brandon phone call (call sheet notes)
+L2572,Manufacturers,J115,PLAD Homes & Suofeiya USA,US_Based,YES,NO,11/24/2026 Brandon phone call (call sheet notes)
+L2573,Manufacturers,V115,PLAD Homes & Suofeiya USA,Outreach_Status,[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2574,Manufacturers,W115,PLAD Homes & Suofeiya USA,Outreach_Date,[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2575,Manufacturers,N115,PLAD Homes & Suofeiya USA,Verification_Notes,(appended),11/24/2026 call: factory is outside the US and builds panelized steel structures (SF and MF). US_Based set to NO and Panelized-Only: Not eligible.,11/24/2026 Brandon phone call (call sheet notes)
+L2576,Manufacturers,Y114,Place Properties,Outreach_Notes (latest),[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2577,Manufacturers,W114,Place Properties,Outreach_Date,[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2578,Manufacturers,Y121,Reframe Systems Inc,Outreach_Notes (latest),[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2579,Manufacturers,W121,Reframe Systems Inc,Outreach_Date,[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2580,Manufacturers,Y128,Schiavi Homes,Outreach_Notes (latest),[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2581,Manufacturers,W128,Schiavi Homes,Outreach_Date,[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2582,Manufacturers,Y136,"Steel River Building Systems, Inc.",Outreach_Notes (latest),[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2583,Manufacturers,W136,"Steel River Building Systems, Inc.",Outreach_Date,[private],[private],11/24/2026 Brandon phone call (call sheet notes)
+L2584,Manufacturers,A12,ATCO Structures (NOT A FACTORY - Spring mailing office; plant is row 13),Company Name,ATCO Structures,ATCO Structures (NOT A FACTORY - Spring mailing office; plant is row 13),12/03/2026: Texas TDLR shows Spring is a mailing office; plant is Diboll (row 13)
+L2585,Manufacturers,M172,Z Modular a div of Zekelman Industries,Active,,YES,12/03/2026: Feb 2026 article describes the Chandler plant building multifamily housing
+L2586,Manufacturers,M159,Unibilt Custom Homes,Active,UNKNOWN,YES,12/03/2026: JDM Structures (11/09) confirms Unibilt currently manufactures its modular homes
