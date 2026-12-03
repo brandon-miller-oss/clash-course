@@ -49,7 +49,9 @@ TABS = {
 NOT_NAMES = {"Inside", "Vice", "General", "Sales", "Survey", "Wrong", "Director", "Chief", "Main", "Office", "Not", "Company", "Plant"}
 # contacts named only in notes (not in a contact column)
 EXTRA_PRIVATE_NAMES = ["Jason P. Hannah", "Erin Flynn", "Chris Hamm", "Preston Clark", "Andrew Troyer", "Kirk Schaekel",
-                       "Jen Jellison", "Luke Holwald", "Ryan Stockton", "Ron Procunier", "Sumner Douglas", "Mitch Sklar"]
+                       "Jen Jellison", "Luke Holwald", "Ryan Stockton", "Ron Procunier", "Sumner Douglas", "Mitch Sklar",
+                       "Vaughan Buckley", "Paul Marban", "Kevin Light", "Libby",
+                       "David Coltrin", "Jill Cottwitz", "Preston Jennings", "Gene Eidelman"]
 PRIVATE_COLS = ["Email", "Email notes", "Survey_Contact / Contact", "Outreach_Notes (latest)", "Contact"]
 OUTREACH_COLS = ["Outreach_Status", "Outreach_Date", "Survey_Contact / Contact", "Outreach_Notes (latest)"]
 
@@ -106,7 +108,10 @@ def main(path):
                      r"sagebrush|northwest|dakota|impresa|professional|homes|services|solutions|enterprise|"
                      r"engineer|operation|executive|president|manager|director|project|marketing|estimat|state|county|city)")
     names = {n for n in names if n.split()[0] not in NOT_NAMES and not BIZ.search(n)}
-    name_re = re.compile("|".join(re.escape(n) for n in sorted(names, key=len, reverse=True))) if names else None
+    name_re = re.compile(r"\b(?:" + "|".join(re.escape(n) for n in sorted(names, key=len, reverse=True)) + r")\b") if names else None
+
+    def scrub_names(text):
+        return name_re.sub("[contact]", text) if name_re is not None else text
     for name, (hdr, prefix, fname) in TABS.items():
         df = frames[name]
         public = df.drop(columns=[c for c in PRIVATE_COLS if c in df.columns])
@@ -180,7 +185,7 @@ def main(path):
                 "in_survey_frame": "1" if (r.get("Survey_Eligible") or "") == "Eligible" else "0",
                 "outreach_status": r.get("Outreach_Status") or "",
                 "found_via": r.get("Source") or "",
-                "notes": EMAIL.sub("[email]", r.get("Verification_Notes") or ""),
+                "notes": scrub_names(EMAIL.sub("[email]", r.get("Verification_Notes") or "")),
                 "source_tab": name,
                 "export_date": f"{dt.date.today():%Y-%m-%d}",
             })
